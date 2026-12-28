@@ -1,5 +1,4 @@
-# 99poojas
-Official website and information about 99poojas – Pooja and Pandit Services in Hyderabad.
+
 # 99poojas – Pooja and Pandit Services in Hyderabad
 
 **Official Website:** https://99poojas.com/
